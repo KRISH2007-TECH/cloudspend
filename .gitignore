@@ -1,0 +1,53 @@
+# Python environments and interpreter output
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, coverage, and build artifacts
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+build/
+dist/
+*.egg-info/
+
+# Local credentials and Streamlit secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local databases and runtime logs
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+*.csv
+*.xlsx
+*.parquet
+data/cloudspend.db*
+
+# Locally generated/imported billing data (never publish user billing exports)
+data/generated/*
+!data/generated/.gitkeep
+data/imported/*
+!data/imported/.gitkeep
+data/samples/*
+!data/samples/.gitkeep
+
+# OS/editor artifacts and local workspace settings
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
