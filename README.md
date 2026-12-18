@@ -2,6 +2,8 @@
 
 **A local-first cloud cost analysis and decision-support application.**
 
+**Live demo:** [Open CloudSpend](https://cloudspread.streamlit.app/)
+
 CloudSpend uses synthetic records or a user's mapped billing CSV to explore spending, flag unusual observations, forecast near-term costs, investigate resource utilization, and compare hypothetical savings scenarios. The application uses a local SQLite database and does not connect to, control, or modify cloud-provider resources.
 
 > **Prototype notice:** Generated data and model output are for demonstration and decision support. An alert is not proof of waste, fraud, or an operational fault. Simulated savings are not guaranteed.
